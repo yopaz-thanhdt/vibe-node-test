@@ -1,10 +1,5 @@
 {
   "name": "vibe-node",
   "private": true,
-  "scripts": {
-    "start": "node server.js"
-  },
-  "dependencies": {
-    "@aws-sdk/client-s3": "^3.1199.0"
-  }
+  "scripts": { "start": "node server.js" }
 }
